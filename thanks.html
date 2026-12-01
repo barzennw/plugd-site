@@ -1,0 +1,48 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Thanks for getting Plugd</title>
+<link rel="icon" href="icon.png">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;800&display=swap" rel="stylesheet">
+<style>
+  :root { --bg: #06070a; --text: #f4f6fb; --muted: #8a93a6; --c1: #59ffa6; --c2: #33d9ff; --c3: #9973ff; --line: rgba(255,255,255,.08); }
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  body { min-height: 100vh; display: grid; place-items: center; padding: 24px 16px; background: var(--bg); color: var(--text);
+         font-family: Inter, -apple-system, sans-serif; -webkit-font-smoothing: antialiased; text-align: center; overflow-x: hidden; }
+  body::before { content: ""; position: fixed; inset: 0; pointer-events: none; border: 3px solid var(--c1);
+                 box-shadow: 0 0 40px var(--c1), inset 0 0 60px color-mix(in srgb, var(--c2) 45%, transparent);
+                 animation: glow 2.4s ease-in-out infinite alternate; }
+  @keyframes glow { from { opacity: .35 } to { opacity: 1 } }
+  .card { max-width: 520px; }
+  img { width: 96px; height: 96px; margin-bottom: 26px; filter: drop-shadow(0 0 30px color-mix(in srgb, var(--c1) 60%, transparent)); }
+  h1 { font-size: clamp(32px, 6vw, 48px); letter-spacing: -.04em; font-weight: 800; line-height: 1.05; }
+  h1 span { background: linear-gradient(90deg, var(--c1), var(--c2), var(--c3)); -webkit-background-clip: text; background-clip: text; color: transparent; }
+  p { color: var(--muted); font-size: 17px; margin-top: 16px; line-height: 1.55; }
+  ol { text-align: left; margin: 30px auto 0; display: grid; gap: 12px; list-style: none; counter-reset: s; }
+  li { counter-increment: s; display: flex; gap: 14px; align-items: flex-start; padding: 16px 18px; border: 1px solid var(--line);
+       border-radius: 16px; background: rgba(255,255,255,.03); font-size: 15px; line-height: 1.5; }
+  li::before { content: counter(s); flex: none; width: 26px; height: 26px; border-radius: 50%; display: grid; place-items: center;
+               font-weight: 800; font-size: 13px; color: #021; background: linear-gradient(135deg, var(--c1), var(--c2)); }
+  a.back { display: inline-block; margin-top: 30px; color: var(--muted); font-size: 14px; }
+  a.back:hover { color: var(--text); }
+  @media (prefers-reduced-motion: reduce) { body::before { animation: none; } }
+</style>
+</head>
+<body>
+  <div class="card">
+    <img src="icon.png" alt="Plugd icon">
+    <h1>You're <span>plugged in.</span></h1>
+    <p>Thanks for buying Plugd! Here's how to get started:</p>
+    <ol>
+      <li>Check your email for your download link and license key. It can take a minute to arrive.</li>
+      <li>Open the download and drag Plugd into your Applications folder.</li>
+      <li>Open Plugd, then plug in your MacBook. ⚡</li>
+    </ol>
+    <p style="font-size:14px">macOS says it can't verify Plugd? Open <b>System Settings → Privacy &amp; Security</b>, scroll down and click <b>Open Anyway</b> next to Plugd. You only need to do this once.</p>
+    <p style="font-size:14px">No email? Check your spam folder, or download Plugd any time from your Kelviq customer portal.</p>
+    <a class="back" href="index.html">← Back to Plugd</a>
+  </div>
+</body>
+</html>
