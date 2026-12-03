@@ -5,7 +5,15 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Plugd — A charging moment for your Mac</title>
 <meta name="description" content="Plugd gives your MacBook a beautiful charging animation every time you plug in. Halo, Liquid and Bolt styles. One-time purchase.">
-<link rel="icon" href="icon.png">
+<link rel="icon" type="image/png" href="favicon.png">
+<link rel="apple-touch-icon" href="apple-touch-icon.png">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Plugd — Plug in. Watch it come alive.">
+<meta property="og:description" content="A charging animation for your Mac, like the one on iPhone. Pick Halo, Liquid or Bolt. $4.99 one-time.">
+<meta property="og:image" content="https://getplugd.app/og.jpg">
+<meta property="og:url" content="https://getplugd.app/">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:image" content="https://getplugd.app/og.jpg">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
@@ -44,7 +52,8 @@
         background: rgba(6,7,10,.65); border-bottom: 1px solid var(--line); }
   nav .wrap { display: flex; align-items: center; justify-content: space-between; height: 64px; }
   .brand { display: flex; align-items: center; gap: 10px; font-weight: 700; font-size: 18px; letter-spacing: -.01em; }
-  .brand img { width: 30px; height: 30px; }
+  .brand img { width: 30px; height: 30px; border-radius: 8px; }
+  .wm-d { background: linear-gradient(180deg, #3fe6ee, #2fd0ff); -webkit-background-clip: text; background-clip: text; color: transparent; }
   .nav-links { display: flex; gap: 28px; align-items: center; font-size: 14px; color: var(--muted); }
   .nav-links a:hover { color: var(--text); }
   .btn { display: inline-flex; align-items: center; gap: 8px; border-radius: 999px; font-weight: 600; cursor: pointer;
@@ -222,7 +231,7 @@
 
 <nav>
   <div class="wrap">
-    <a href="#" class="brand"><img src="icon.png" alt="">Plugd</a>
+    <a href="#" class="brand"><img src="icon.png" alt=""><span>Plug<span class="wm-d">d</span></span></a>
     <div class="nav-links">
       <a href="#styles">Styles</a>
       <a href="#features">Features</a>
@@ -394,7 +403,7 @@
 
 <footer>
   <div class="wrap">
-    <a href="#" class="brand" style="font-size:15px"><img src="icon.png" alt="" style="width:22px;height:22px">Plugd</a>
+    <a href="#" class="brand" style="font-size:15px"><img src="icon.png" alt="" style="width:22px;height:22px"><span>Plug<span class="wm-d">d</span></span></a>
     <span>© 2026 Plugd · Made for Mac</span>
   </div>
 </footer>
