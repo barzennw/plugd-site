@@ -2,6 +2,13 @@
 <html lang="en">
 <head>
 <meta charset="utf-8">
+<!-- Google tag (Google Analytics 4: G-SMQQ0F4940) -->
+<script async src="https://www.googletagmanager.com/gtm.js?id=GTM-5V9XPR55"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+</script>
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Thanks for getting Plugd</title>
 <meta name="robots" content="noindex">
@@ -49,5 +56,9 @@
     <p style="font-size:14px">No email? Check your spam folder, or find your key any time in your Kelviq customer portal.</p>
     <a class="back" href="index.html">← Back to Plugd</a>
   </div>
+<script>
+  gtag('event', 'purchase', {currency: 'USD', value: 4.99, items: [{item_name: 'Plugd', price: 4.99}]});
+  document.querySelectorAll('a[href^="Plugd.dmg"]').forEach(a => a.addEventListener('click', () => gtag('event', 'download_app', {link_text: 'thanks page'})));
+</script>
 </body>
 </html>

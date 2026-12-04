@@ -2,6 +2,13 @@
 <html lang="en">
 <head>
 <meta charset="utf-8">
+<!-- Google tag (Google Analytics 4: G-SMQQ0F4940) -->
+<script async src="https://www.googletagmanager.com/gtm.js?id=GTM-5V9XPR55"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+</script>
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Plugd — Plug in. Watch it come alive.</title>
 <meta name="description" content="Plugd gives your MacBook a beautiful charging animation every time you plug in, like the one on iPhone. Choose Halo, Liquid or Bolt. Native macOS app, $4.99 one-time.">
@@ -478,6 +485,7 @@ const PLUGD = {
   document.querySelectorAll('.js-buy').forEach(a => {
     if (ready) {
       a.href = checkoutUrl;
+      a.addEventListener('click', () => gtag('event', 'begin_checkout', {currency: 'USD', value: parseFloat(PLUGD.price.replace(/[^0-9.]/g, '')), items: [{item_name: 'Plugd', price: 4.99}]}));
     } else {
       a.addEventListener('click', e => {
         e.preventDefault();
@@ -485,6 +493,8 @@ const PLUGD = {
       });
     }
   });
+  // Analytics: count app downloads (every link to the DMG)
+  document.querySelectorAll('a[href^="Plugd.dmg"]').forEach(a => a.addEventListener('click', () => gtag('event', 'download_app', {link_text: a.textContent.trim().slice(0, 40)})));
 })();
 </script>
 <script>
