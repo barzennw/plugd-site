@@ -1,0 +1,41 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Page not found · Plugd</title>
+<meta name="robots" content="noindex">
+<meta name="theme-color" content="#06070a">
+<link rel="icon" href="/favicon.ico" sizes="any">
+<link rel="icon" type="image/png" sizes="32x32" href="/favicon-32.png">
+<link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;800&display=swap" rel="stylesheet">
+<style>
+  :root { --bg: #06070a; --text: #f4f6fb; --muted: #8a93a6; --c1: #59ffa6; --c2: #33d9ff; --c3: #9973ff; }
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  body { min-height: 100vh; display: grid; place-items: center; padding: 24px 16px; background: var(--bg); color: var(--text);
+         font-family: Inter, -apple-system, sans-serif; -webkit-font-smoothing: antialiased; text-align: center; overflow-x: clip; }
+  .card { max-width: 520px; }
+  /* the Plugd ring, unplugged: drawn only part-way */
+  .ring { width: 120px; height: 120px; margin: 0 auto 30px; border-radius: 50%; position: relative;
+          background: conic-gradient(from 200deg, transparent 0deg, #8c80ff 40deg, #38d4ff 120deg, transparent 121deg);
+          -webkit-mask: radial-gradient(circle, transparent 41px, #000 42px, #000 58px, transparent 59px);
+                  mask: radial-gradient(circle, transparent 41px, #000 42px, #000 58px, transparent 59px); }
+  h1 { font-size: clamp(34px, 7vw, 52px); letter-spacing: -0.04em; font-weight: 800; line-height: 1.05; }
+  h1 span { background: linear-gradient(90deg, var(--c1), var(--c2), var(--c3)); -webkit-background-clip: text; background-clip: text; color: transparent; }
+  p { color: var(--muted); font-size: 17px; margin-top: 14px; line-height: 1.55; }
+  a.btn { display: inline-block; margin-top: 28px; padding: 14px 26px; border-radius: 999px; font-weight: 600; color: #021;
+          background: linear-gradient(135deg, var(--c1), var(--c2)); text-decoration: none; box-shadow: 0 0 40px -8px var(--c1); }
+</style>
+</head>
+<body>
+  <div class="card">
+    <div class="ring" aria-hidden="true"></div>
+    <h1>This page is <span>unplugged.</span></h1>
+    <p>We couldn't find what you were looking for.</p>
+    <a class="btn" href="/">Back to Plugd</a>
+  </div>
+</body>
+</html>

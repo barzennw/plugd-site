@@ -4,16 +4,53 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Plugd — Plug in. Watch it come alive.</title>
-<meta name="description" content="Plugd gives your MacBook a beautiful charging animation every time you plug in. Halo, Liquid and Bolt styles. One-time purchase.">
-<link rel="icon" type="image/png" href="favicon.png">
-<link rel="apple-touch-icon" href="apple-touch-icon.png">
+<meta name="description" content="Plugd gives your MacBook a beautiful charging animation every time you plug in, like the one on iPhone. Choose Halo, Liquid or Bolt. Native macOS app, $4.99 one-time.">
+<link rel="canonical" href="https://getplugd.app/">
+<meta name="theme-color" content="#06070a">
+<meta name="color-scheme" content="dark">
+<meta name="robots" content="index, follow">
+<meta name="author" content="Plugd">
+<meta name="apple-mobile-web-app-title" content="Plugd">
+
+<!-- icons -->
+<link rel="icon" href="/favicon.ico" sizes="any">
+<link rel="icon" type="image/png" sizes="32x32" href="/favicon-32.png">
+<link rel="icon" type="image/png" sizes="16x16" href="/favicon-16.png">
+<link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png">
+<link rel="manifest" href="/site.webmanifest">
+
+<!-- sharing (X, iMessage, Slack, LinkedIn, Facebook) -->
 <meta property="og:type" content="website">
+<meta property="og:site_name" content="Plugd">
+<meta property="og:url" content="https://getplugd.app/">
 <meta property="og:title" content="Plugd — Plug in. Watch it come alive.">
 <meta property="og:description" content="A charging animation for your Mac, like the one on iPhone. Pick Halo, Liquid or Bolt. $4.99 one-time.">
 <meta property="og:image" content="https://getplugd.app/og.jpg">
-<meta property="og:url" content="https://getplugd.app/">
+<meta property="og:image:type" content="image/jpeg">
+<meta property="og:image:width" content="2000">
+<meta property="og:image:height" content="1125">
+<meta property="og:image:alt" content="Plugd — Plug in. Watch it come alive. A MacBook screen with a glowing ring at 82% charging.">
 <meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Plugd — Plug in. Watch it come alive.">
+<meta name="twitter:description" content="A charging animation for your Mac, like the one on iPhone. Pick Halo, Liquid or Bolt.">
 <meta name="twitter:image" content="https://getplugd.app/og.jpg">
+<meta name="twitter:image:alt" content="Plugd — a glowing ring charging animation on a MacBook screen.">
+
+<!-- structured data for search engines -->
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "SoftwareApplication",
+  "name": "Plugd",
+  "description": "A charging animation for your Mac, like the one on iPhone. Choose Halo, Liquid or Bolt.",
+  "url": "https://getplugd.app/",
+  "image": "https://getplugd.app/og.jpg",
+  "applicationCategory": "UtilitiesApplication",
+  "operatingSystem": "macOS 13 or later",
+  "downloadUrl": "https://getplugd.app/Plugd.dmg",
+  "offers": {"@type": "Offer", "price": "4.99", "priceCurrency": "USD"}
+}
+</script>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
@@ -67,7 +104,8 @@
   .btn-ghost:hover { background: rgba(255,255,255,.1); }
 
   /* ---------- Hero ---------- */
-  .hero { padding: 88px 0 40px; text-align: center; position: relative; }
+  html, body { overflow-x: clip; }
+  .hero { padding: 88px 0 40px; text-align: center; position: relative; overflow-x: clip; }
   .hero::before { content: ""; position: absolute; left: 50%; top: -120px; width: 900px; height: 600px; transform: translateX(-50%);
                   background: radial-gradient(closest-side, color-mix(in srgb, var(--c2) 22%, transparent), transparent);
                   pointer-events: none; z-index: -1; }
@@ -231,7 +269,7 @@
 
 <nav>
   <div class="wrap">
-    <a href="#" class="brand"><img src="icon.png" alt=""><span>Plug<span class="wm-d">d</span></span></a>
+    <a href="#" class="brand"><img src="icon.png" alt="Plugd" width="30" height="30"><span>Plug<span class="wm-d">d</span></span></a>
     <div class="nav-links">
       <a href="#styles">Styles</a>
       <a href="#features">Features</a>
@@ -403,7 +441,7 @@
 
 <footer>
   <div class="wrap">
-    <a href="#" class="brand" style="font-size:15px"><img src="icon.png" alt="" style="width:22px;height:22px"><span>Plug<span class="wm-d">d</span></span></a>
+    <a href="#" class="brand" style="font-size:15px"><img src="icon.png" alt="Plugd" width="22" height="22" style="width:22px;height:22px"><span>Plug<span class="wm-d">d</span></span></a>
     <span>© 2026 Plugd · Made for Mac</span>
   </div>
 </footer>
