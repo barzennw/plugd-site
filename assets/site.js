@@ -2,7 +2,7 @@
    CHECKOUT SETTINGS — prices and the Kelviq product
    ============================================================ */
 const PLUGD = {
-  price: '$4.99',          // shown everywhere on the site
+  price: '$2.99',          // shown everywhere on the site
   regularPrice: '$6.99',   // shown crossed out next to "Launch price"
   kelviq: {
     productId: 'b0b68b00-7b7d-42c2-891b-c6aaf5bb4cc7', // Kelviq → Products → Get Link → the ID after /buy/
