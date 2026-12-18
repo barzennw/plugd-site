@@ -294,13 +294,15 @@ h1, h2, h3, h4, .brand, .price, .btn, summary { font-family: var(--display); }
 h1 { font-weight: 600; letter-spacing: -.03em; line-height: 1.04; }
 h2 { font-weight: 600; letter-spacing: -.025em; line-height: 1.1; }
 h3, h4 { font-weight: 600; letter-spacing: -.015em; }
-h1 .grad, .grad { background: linear-gradient(95deg, #7ff0b8, #6fd6f2 55%, #a993ff); -webkit-background-clip: text; background-clip: text; color: transparent; }
+/* solid two-tone headings: no gradient text anywhere */
+h1 .grad, .grad, h2 .grad { background: none; -webkit-background-clip: border-box; background-clip: border-box; color: #8E8E99; }
+.wm-d { background: none; -webkit-background-clip: border-box; background-clip: border-box; color: #3ad8ec; }
 .sub, .lead { color: var(--muted); }
 
 /* hand-drawn underline under the hero accent */
 .hand { position: relative; display: inline-block; }
 .hand .scribble { position: absolute; left: 45.5%; bottom: -.16em; width: 54%; height: .32em; overflow: visible; pointer-events: none; }
-.hand .scribble path { fill: none; stroke: url(#scribbleGrad); stroke-width: 5; stroke-linecap: round; stroke-dasharray: 900; stroke-dashoffset: 900; animation: scribble 1.1s .7s cubic-bezier(.6,0,.2,1) forwards; }
+.hand .scribble path { fill: none; stroke: #6fe3a8; stroke-width: 5; stroke-linecap: round; stroke-dasharray: 900; stroke-dashoffset: 900; animation: scribble 1.1s .7s cubic-bezier(.6,0,.2,1) forwards; }
 @keyframes scribble { to { stroke-dashoffset: 0; } }
 
 /* ---------- Floating glass nav ---------- */
@@ -378,3 +380,48 @@ footer { border-top: 1px solid var(--line); color: var(--dim); }
 #install-help h3 { font-family: var(--display); font-weight: 600; }
 .nw { white-space: nowrap; }
 @media (max-width: 640px) { .hand .scribble { display: none; } }
+
+/* ---------- Homepage: how it works ---------- */
+.steps { list-style: none; display: grid; grid-template-columns: repeat(3, 1fr); gap: 14px; margin-top: 52px; counter-reset: none; }
+.steps li { padding: 30px 28px 32px; border-radius: 22px; background: var(--panel); box-shadow: inset 0 1px 0 rgba(255,255,255,.04), 0 0 0 1px var(--line); }
+.step-n { display: block; font: 500 13px ui-monospace, SFMono-Regular, Menlo, monospace; color: var(--dim); letter-spacing: .06em; margin-bottom: 40px; }
+.steps h3 { font-size: 22px; }
+.steps p { color: var(--muted); font-size: 15.5px; margin-top: 8px; }
+
+/* ---------- Homepage: the little things ---------- */
+.details-grid { display: grid; grid-template-columns: 5fr 7fr; gap: 64px; align-items: start; }
+.details-intro { position: sticky; top: 110px; }
+.details-intro .lead { margin-top: 16px; }
+.more-link { display: inline-flex; gap: 6px; margin-top: 22px; color: var(--text); font-family: var(--display); font-weight: 600; border-bottom: 1px solid var(--line-2); padding-bottom: 2px; }
+.more-link:hover { border-color: var(--text); }
+.more-link span { transition: transform .2s; } .more-link:hover span { transform: translateX(3px); }
+.details-list { list-style: none; display: grid; grid-template-columns: 1fr 1fr; }
+.details-list li { display: flex; gap: 14px; padding: 22px 8px 22px 0; border-top: 1px solid var(--line); }
+.details-list .ic, .feature .ic { flex: none; width: 38px; height: 38px; border-radius: 11px; display: grid; place-items: center; color: var(--text-2);
+                                   background: rgba(255,255,255,.04); box-shadow: var(--glass-in), 0 0 0 1px var(--line); font-size: 0; }
+.details-list h4 { font-size: 16.5px; }
+.details-list p { color: var(--muted); font-size: 14.5px; margin-top: 3px; }
+
+/* ---------- Homepage: a note from the maker ---------- */
+.note { max-width: 760px; margin: 0 auto; padding: 48px 52px; border-radius: 28px; background: var(--panel);
+        box-shadow: inset 0 1px 0 rgba(255,255,255,.04), 0 0 0 1px var(--line); }
+.note blockquote p { font-family: var(--display); font-size: clamp(20px, 2.2vw, 25px); line-height: 1.5; letter-spacing: -.012em; color: var(--text-2); }
+.note blockquote p + p { margin-top: 18px; color: var(--muted); }
+.note figcaption { display: flex; align-items: center; gap: 14px; margin-top: 32px; padding-top: 24px; border-top: 1px solid var(--line); }
+.note figcaption img { border-radius: 9px; }
+.note figcaption span { display: grid; font-size: 14.5px; }
+.note figcaption b { font-family: var(--display); font-weight: 600; }
+.note figcaption a { color: var(--muted); } .note figcaption a:hover { color: var(--text); }
+
+.final { padding: clamp(60px, 8vw, 110px) 0 clamp(90px, 11vw, 140px); }
+.final .cta { margin-top: 8px; }
+
+@media (max-width: 860px) {
+  .steps { grid-template-columns: 1fr; }
+  .step-n { margin-bottom: 18px; }
+  .details-grid { grid-template-columns: 1fr; gap: 28px; }
+  .details-intro { position: static; }
+  .note { padding: 32px 26px; }
+}
+@media (max-width: 560px) { .details-list { grid-template-columns: 1fr; } }
+.details-intro h2 { font-size: clamp(30px, 3.2vw, 42px); }
