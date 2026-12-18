@@ -425,3 +425,16 @@ footer { border-top: 1px solid var(--line); color: var(--dim); }
 }
 @media (max-width: 560px) { .details-list { grid-template-columns: 1fr; } }
 .details-intro h2 { font-size: clamp(30px, 3.2vw, 42px); }
+
+/* ---------- Pricing page ---------- */
+.never { list-style: none; display: grid; grid-template-columns: repeat(4, 1fr); gap: 14px; margin-top: 52px; }
+.never li { padding: 26px 24px 28px; border-radius: 22px; background: var(--panel); box-shadow: inset 0 1px 0 rgba(255,255,255,.04), 0 0 0 1px var(--line); }
+.never .ic { width: 38px; height: 38px; border-radius: 11px; display: grid; place-items: center; color: var(--text-2); margin-bottom: 26px;
+             background: rgba(255,255,255,.04); box-shadow: var(--glass-in), 0 0 0 1px var(--line); }
+.never h4 { font-size: 17px; }
+.never p { color: var(--muted); font-size: 14.5px; margin-top: 5px; }
+.details-list.one-col { grid-template-columns: 1fr; }
+.faq + .more-link { margin-top: 30px; }
+.price-card .secure { display: flex; align-items: center; justify-content: center; }
+@media (max-width: 960px) { .never { grid-template-columns: 1fr 1fr; } }
+@media (max-width: 520px) { .never { grid-template-columns: 1fr; } }
