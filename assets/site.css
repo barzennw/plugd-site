@@ -438,3 +438,12 @@ footer { border-top: 1px solid var(--line); color: var(--dim); }
 .price-card .secure { display: flex; align-items: center; justify-content: center; }
 @media (max-width: 960px) { .never { grid-template-columns: 1fr 1fr; } }
 @media (max-width: 520px) { .never { grid-template-columns: 1fr; } }
+
+/* ---------- Homepage: pricing card + reasons side by side ---------- */
+.pricing-split { display: grid; grid-template-columns: 440px 1fr; gap: 56px; align-items: center; max-width: 1000px; margin: 56px auto 0; }
+.pricing-split .price-card { margin: 0; width: 100%; }
+.pricing-side li:first-child { border-top: 0; }
+@media (max-width: 900px) {
+  .pricing-split { grid-template-columns: 1fr; gap: 28px; max-width: 520px; }
+  .pricing-side li:first-child { border-top: 1px solid var(--line); }
+}

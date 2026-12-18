@@ -62,7 +62,7 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Figtree:wght@400..800&family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="/assets/site.css?v=5">
+<link rel="stylesheet" href="/assets/site.css?v=6">
 </head>
 <body>
 
@@ -221,10 +221,13 @@
 </section>
 
 <section id="pricing" style="padding-top:0">
-  <div class="wrap center">
-    <div class="eyebrow">Pricing</div>
-    <h2>Pay once. Smile every time.</h2>
-    <p class="lead">Free download. No subscription. One license unlocks everything.</p>
+  <div class="wrap">
+    <div class="center">
+      <div class="eyebrow">Pricing</div>
+      <h2>Pay once. <span class="grad">Smile every time.</span></h2>
+      <p class="lead">Free download. No subscription. One license unlocks everything.</p>
+    </div>
+    <div class="pricing-split">
     <div class="price-card">
       <div style="color:var(--muted);font-weight:600">Plugd for Mac</div>
       <div class="launch">Launch price · <s class="js-regular">$6.99</s></div>
@@ -239,7 +242,29 @@
       <a href="#" class="btn btn-lg btn-primary js-buy">Buy Plugd — <span class="js-price">$2.99</span></a>
       <p class="secure"><svg viewBox="0 0 24 24" width="13" height="13" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" style="vertical-align:-2px;margin-right:4px"><rect x="5" y="11" width="14" height="9" rx="2"/><path d="M8 11V8a4 4 0 0 1 8 0v3"/></svg>Secure checkout by Kelviq · Taxes handled for you</p>
     </div>
-    <p style="color:var(--muted);margin-top:26px">Questions before you buy? <a href="/faq/" class="more-link">Read the FAQ</a></p>
+      <ul class="details-list one-col pricing-side">
+        <li><span class="ic"><svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 12a9 9 0 0 1 15.5-6.2L21 8"/><path d="M21 3v5h-5"/><path d="M4 4l16 16"/></svg></span><div><h4>No subscription</h4><p>You pay once. Plugd never asks for money again.</p></div></li>
+        <li><span class="ic"><svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3v12"/><path d="m7 10 5 5 5-5"/><path d="M5 21h14"/></svg></span><div><h4>No upgrade fees</h4><p>Every future update is included, big or small.</p></div></li>
+        <li><span class="ic"><svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="8" r="4"/><path d="M4 21c0-4 3.6-7 8-7s8 3 8 7"/><path d="M3 3l18 18"/></svg></span><div><h4>No account</h4><p>No sign-up, no password. Just a license key.</p></div></li>
+        <li><span class="ic"><svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="M3 5l18 14"/></svg></span><div><h4>No ads</h4><p>Nothing pops up except your charging animation.</p></div></li>
+        <li><span class="ic"><svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="2.5" y="4" width="19" height="12.5" rx="2"/><path d="M8 20.5h8M12 16.5v4"/></svg></span><div><h4>Up to 3 Macs</h4><p>One license covers your MacBook, your work laptop and one more.</p></div></li>
+        <li><span class="ic"><svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 12h12"/><path d="m12 6 6 6-6 6"/><path d="M20 4v16"/></svg></span><div><h4>Moving to a new Mac?</h4><p>Choose “Deactivate This Mac” in the menu bar, then activate on the new one.</p></div></li>
+      </ul>
+    </div>
+  </div>
+</section>
+
+<section id="questions" style="padding-top:0">
+  <div class="wrap center">
+    <div class="eyebrow">Questions</div>
+    <h2>Good to know.</h2>
+    <div class="faq" style="text-align:left">
+      <details><summary>How do I get my license?</summary><p>Your license key arrives by email right after checkout. Click the Plugd icon in your menu bar, paste the key and press Activate.</p></details>
+      <details><summary>Is it really a one-time payment?</summary><p>Yes. You pay <span class="js-price">$2.99</span> once and keep Plugd, plus every update, for good.</p></details>
+      <details><summary>Will it slow down my Mac?</summary><p>No. Plugd sleeps until your power state changes, then wakes for a few seconds to play the animation.</p></details>
+      <details><summary>Does it need any permissions?</summary><p>None. It listens to macOS's own power notifications. No Accessibility, no Screen Recording.</p></details>
+    </div>
+    <a href="/faq/" class="more-link">All questions <span aria-hidden="true">→</span></a>
   </div>
 </section>
 
