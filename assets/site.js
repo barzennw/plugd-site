@@ -34,5 +34,28 @@ const PLUGD = {
 
   // Analytics: count app downloads (every link to the DMG)
   document.querySelectorAll('a[href*="Plugd.dmg"]').forEach(a =>
-    a.addEventListener('click', () => track('event', 'download_app', {link_text: a.textContent.trim().slice(0, 40), page: location.pathname})));
+    a.addEventListener('click', () => {
+      track('event', 'download_app', {link_text: a.textContent.trim().slice(0, 40), page: location.pathname});
+      setTimeout(showInstallHelp, 400); // the download starts; show how to open it
+    }));
+
+  // How to install: shown after every download click
+  function showInstallHelp() {
+    if (document.getElementById('install-help')) return document.getElementById('install-help').showModal();
+    const d = document.createElement('dialog');
+    d.id = 'install-help';
+    d.innerHTML = `
+      <button class="ih-x" aria-label="Close">×</button>
+      <h3>Your download has started</h3>
+      <ol>
+        <li>Open <b>Plugd.dmg</b> from your Downloads and drag <b>Plugd</b> into <b>Applications</b>.</li>
+        <li>Open Plugd from Applications. Its icon appears in your menu bar.</li>
+        <li>If macOS says <i>“Plugd” Not Opened</i>, click <b>Done</b>, then open <b>System Settings → Privacy &amp; Security</b>, scroll down and click <b>Open Anyway</b> next to Plugd. You only do this once.</li>
+      </ol>
+      <p>Need help? <a href="mailto:support@getplugd.app">support@getplugd.app</a></p>`;
+    document.body.appendChild(d);
+    d.querySelector('.ih-x').onclick = () => d.close();
+    d.addEventListener('click', e => { if (e.target === d) d.close(); });
+    d.showModal();
+  }
 })();
